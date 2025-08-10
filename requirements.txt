@@ -1,0 +1,10 @@
+yfinance
+pandas
+numpy
+ta
+requests
+beautifulsoup4
+python-telegram-bot
+lxml
+textblob
+nltk 
